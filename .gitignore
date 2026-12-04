@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+app/google-services.json
+app/src/main/res/values/facebook.xml
+__pycache__/
+.env
